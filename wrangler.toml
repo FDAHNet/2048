@@ -3,7 +3,14 @@ main = "worker/index.js"
 compatibility_date = "2026-03-28"
 
 [observability]
-enabled = true
+enabled = false
+
+[observability.logs]
+enabled = false
+invocation_logs = false
+
+[observability.traces]
+enabled = false
 
 [[r2_buckets]]
 binding = "REPLAY_BUCKET"
